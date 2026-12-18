@@ -65,7 +65,7 @@
 - `frank2.step` — 3D-модель платы в формате STEP.
 - `frank2.dsn`, `frank2.ses` — файлы обмена с Specctra/autorouter.
 - `frank2.pdf` — схема в PDF.
-- `docs/index.html` — интерактивная ведомость компонентов.
+- `docs/index.html` — интерактивный сборочный чертеж и список элементов (iBOM).
 - `photos/` — фотографии платы.
 
 ## Открытие проекта
