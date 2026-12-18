@@ -30,6 +30,7 @@
 | [Интерактивный BOM](https://aaydev.github.io/frank2-2024/index.html) | Интерактивная ведомость компонентов (Interactive BOM) |
 | [Фото платы](photos/IMG_20250202_152601_870.jpg) | Фотография собранной платы |
 | [Страница FRANK на сайте Murmulator](https://murmulator.ru/mm-frank) | Описание проекта и возможностей платформы |
+| [Обновленная прошивка PS/2-USB для RP2040 Zero](https://github.com/aaydev/hecate/releases) | Обновленная прошивка PS/2-USB Hecate |
 
 ## Состав репозитория
 
