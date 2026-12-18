@@ -63,5 +63,7 @@
 ## Авторство и ссылки
 
 Аппаратная разработка FRANK описана на [сайте Murmulator](https://murmulator.ru/mm-frank). Автор платы — **Михаил Xtremespb**.
+
 Сайт RH1.tech с актуальными версиями плат автора [rh1.tech](https://rh1.tech/ru-ru).
+
 Группа Мурмулятора в Телеграм: [t.me/ZX_MURMULATOR](https://t.me/ZX_MURMULATOR).
